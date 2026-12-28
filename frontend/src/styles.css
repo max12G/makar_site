@@ -1,0 +1,33 @@
+/* Альбом коллекционера: зелёное сукно и картонные холдеры */
+:root { --felt:#173f35; --felt-dark:#0f2d26; --card:#f3f0e6; --ink:#1d241f; --brass:#d9b25f; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--felt); color:var(--card); font:17px/1.55 "Golos Text", sans-serif; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; padding:18px 5vw; background:var(--felt-dark); }
+nav { display:flex; flex-wrap:wrap; gap:22px; align-items:center; }
+a { color:inherit; text-underline-offset:4px; }
+nav a { text-decoration:none; } nav a.active { color:var(--brass); text-decoration:underline; }
+.logo, h1, h2 { font-family:Prata, serif; font-weight:400; }
+.logo { font-size:1.4rem; text-decoration:none; color:var(--brass); }
+main { max-width:1040px; margin:0 auto; padding:40px 20px; }
+h1 { font-size:clamp(2rem,5vw,3.2rem); line-height:1.15; margin:0 0 24px; }
+input, button { font:inherit; border-radius:3px; padding:11px 14px; }
+input { display:block; width:100%; border:1px solid transparent; background:var(--card); color:var(--ink); }
+button { background:var(--brass); color:var(--ink); border:1px solid var(--brass); cursor:pointer; font-weight:600; }
+button.quiet { background:transparent; color:var(--card); }
+button:disabled { opacity:.6; }
+:focus-visible { outline:3px solid var(--brass); outline-offset:2px; }
+.search { max-width:420px; margin-bottom:32px; }
+form { display:grid; gap:14px; max-width:420px; }
+.actions { display:flex; flex-wrap:wrap; gap:10px; }
+.album { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:22px; }
+.holder { margin:0; background:var(--card); color:var(--ink); padding:18px; text-align:center; box-shadow:0 6px 0 var(--felt-dark); }
+.holder img { display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:50%; margin-bottom:12px; box-shadow:inset 0 0 0 2px #0003, 0 0 0 6px #d8d3c3; }
+.holder a { text-decoration:none; }
+.holder strong { display:block; font-family:Prata, serif; font-weight:400; font-size:1.2rem; }
+.holder span, .holder em { display:block; }
+.holder em { margin-top:8px; font-size:.85rem; color:#7a5a12; }
+.holder em.approved { color:#1d6b45; } .holder em.rejected { color:#98332a; }
+.pair { display:flex; flex-wrap:wrap; gap:22px; margin-bottom:20px; }
+.pair .holder { width:min(100%,360px); }
+.people { list-style:none; padding:0; } .people li { padding:14px 0; border-bottom:1px solid #ffffff30; }
+article { margin-bottom:48px; }

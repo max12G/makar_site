@@ -1,0 +1,16 @@
+/* Палитра: тёмно-синий бархат монетного планшета и латунь */
+:root { --velvet:#16263d; --tray:#20344f; --brass:#d4af62; --text:#eef1f5; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--velvet); color:var(--text); font:17px/1.5 "PT Serif", Georgia, serif; }
+header { display:flex; flex-wrap:wrap; gap:20px; align-items:center; padding:16px 24px; border-bottom:1px solid var(--brass); }
+main { max-width:960px; margin:0 auto; padding:24px; }
+a { color:var(--brass); }
+input, button { font:inherit; padding:8px 12px; border-radius:4px; border:1px solid var(--brass); }
+button { background:var(--brass); color:var(--velvet); cursor:pointer; }
+form.stack { display:grid; gap:12px; max-width:380px; }
+.grid { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:20px; }
+.grid li { background:var(--tray); padding:16px; text-align:center; }
+.grid img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:50%; display:block; }
+.grid small { display:block; }
+.photos { display:flex; flex-wrap:wrap; gap:16px; }
+.photos img { width:min(100%,380px); }
